@@ -1,1 +1,2 @@
-select * from sales_daily;
+select margin,
+from sales_daily;
